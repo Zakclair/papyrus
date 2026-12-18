@@ -1,0 +1,15 @@
+{
+  "spec": 1,
+  "name": "Papyrus",
+  "previewText": "Papyrus everywhere.",
+  "main": {
+    "ggsans-Bold": "https://raw.githubusercontent.com/ThetaApps/font-undertale/master/Papyrus/Papyrus.otf",
+    "ggsans-Medium": "https://raw.githubusercontent.com/ThetaApps/font-undertale/master/Papyrus/Papyrus.otf",
+    "ggsans-Normal": "https://raw.githubusercontent.com/ThetaApps/font-undertale/master/Papyrus/Papyrus.otf",
+    "ggsans-Semibold": "https://raw.githubusercontent.com/ThetaApps/font-undertale/master/Papyrus/Papyrus.otf",
+    "ggsans-ExtraBold": "https://raw.githubusercontent.com/ThetaApps/font-undertale/master/Papyrus/Papyrus.otf",
+    "ggmono-Normal": "https://raw.githubusercontent.com/ThetaApps/font-undertale/master/Papyrus/Papyrus.otf",
+    "ggmono-Bold": "https://raw.githubusercontent.com/ThetaApps/font-undertale/master/Papyrus/Papyrus.otf",
+    "SourceCodePro-Semibold": "https://raw.githubusercontent.com/ThetaApps/font-undertale/master/Papyrus/Papyrus.otf"
+  }
+}
